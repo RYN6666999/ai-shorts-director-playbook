@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+output/
+_tmp_build/
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg

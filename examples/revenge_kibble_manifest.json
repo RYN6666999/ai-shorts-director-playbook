@@ -1,0 +1,61 @@
+{
+  "gpu": "L4",
+  "jobs": [
+    {
+      "id": "anchor_one_kibble",
+      "type": "image",
+      "inputs": ["anchor_cute.png"],
+      "aspect": "9:16",
+      "size": "1.6K",
+      "seed": 42,
+      "prompt": "Edit @Image1. Keep the exact same tiny fluffy orange tabby kitten face, forehead M-stripes, amber eyes, pink nose, and soft white front paws. Place the kitten sitting centered on a sunlit light-oak wooden kitchen table directly behind a clean white ceramic cat bowl that is completely empty except for ONE tiny lone brown dry kibble sitting right in the center of the bowl. The kitten's ears droop sideways and downward, whiskers angle low, and its wide glossy eyes look straight down at that single pathetic kibble. Bright morning sunlight streaming through sheer white curtains behind, shallow depth of field, natural lifestyle photography, zero text, zero captions, zero watermarks."
+    },
+    {
+      "id": "anchor_feast_table",
+      "type": "image",
+      "inputs": ["@anchor_one_kibble"],
+      "aspect": "9:16",
+      "size": "1.6K",
+      "seed": 42,
+      "prompt": "Edit @Image1. Keep the exact same camera angle, sunlit wooden table, sheer white curtains, white ceramic cat bowl, and the exact same fluffy orange tabby kitten with NO headband and NO apron. Now the white ceramic bowl is piled high with a steaming, glistening golden mountain of gourmet wok-fried shrimp and egg rice topped with fresh green scallions, rising wisps of white steam catching the morning sunlight. Beside the ceramic bowl on the wooden table rests that single tiny brown dry kibble untouched. The kitten sits proudly behind the steaming feast with relaxed upright ears and a confident bright gaze. Natural lifestyle photography, zero text, zero watermarks."
+    },
+    {
+      "id": "shot1_disrespect",
+      "type": "video",
+      "mode": "frames",
+      "first": "anchor_cute.png",
+      "last": "@anchor_one_kibble",
+      "seconds": 4,
+      "aspect": "9:16",
+      "resolution": "480P",
+      "intensity": "mid",
+      "fast": true,
+      "prompt": "A zero-text four-second visual comedy setup: bright morning light glints off the empty white ceramic bowl on the wooden table as the fluffy orange tabby kitten rests its white paws near the bowl, ears perked high, pupils wide, looking eagerly toward the upper-right corner. A human hand (wrist and fingers only, no face visible) enters casually from upper-right, drops ONE tiny lone brown dry kibble into the center of the bowl where it bounces once, then brushes its fingers together dismissively and withdraws. The kitten's gaze drops slowly into the bowl, both ears flatten and droop downward to the sides, whiskers sag, locking cleanly onto the final frame. Zero text, zero captions, zero watermarks."
+    },
+    {
+      "id": "shot2_snap_transform",
+      "type": "video",
+      "mode": "frames",
+      "first": "@anchor_one_kibble",
+      "last": "anchor_chef.png",
+      "seconds": 3,
+      "aspect": "9:16",
+      "resolution": "480P",
+      "intensity": "high",
+      "fast": true,
+      "prompt": "A zero-text three-second turning point: staring down at the single kibble, the kitten slowly raises its head straight into the camera lens as its drooping ears snap sharply upright, jaw tightens, and eyes narrow into razor-sharp slits while the camera pushes in rapidly. The kitten shoves the white bowl aside with one paw and whips a tightly rolled white cotton chef headband onto its forehead. A towering wave of bright orange-gold wok flames and glowing embers surges upward from the bottom of the frame, engulfing the room and dissolving seamlessly into the smoky red-lantern night-market stall where the kitten grips the black iron wok handle in its fierce chef stance. Zero text, zero captions, zero watermarks."
+    },
+    {
+      "id": "shot4_revenge_payoff",
+      "type": "video",
+      "mode": "ref",
+      "inputs": ["@anchor_feast_table"],
+      "seconds": 4,
+      "aspect": "9:16",
+      "resolution": "480P",
+      "intensity": "mid",
+      "fast": true,
+      "prompt": "A zero-text four-second comedic payoff: a bright puff of white wok steam clears upward across the lens to reveal the fluffy orange tabby kitten in warm morning light behind its ceramic bowl heaped with steaming golden fried shrimp rice, with the single dry kibble resting on the table next to it. The human hand (wrist and fingers only) creeps sneakily in from upper-right reaching toward the fried rice. The kitten shifts its eyes sideways, swiftly raises its right white paw and delivers one crisp comedic slap onto the back of the hand, making it flinch and retreat. The kitten coolly uses its left paw to slide the lone dry kibble toward the right edge, curves its eyes into smug crescents, and dives joyfully into its gourmet fried rice. Zero text, zero captions, zero watermarks."
+    }
+  ]
+}
