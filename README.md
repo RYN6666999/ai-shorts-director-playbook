@@ -67,18 +67,31 @@ BGM_offset = 起鼓爆點秒數 - 第一個大切點秒數
 
 ---
 
+## AI 的美感（AI Aesthetics）
+
+除了短影音製片，我們也把「如何治好 AI 網頁的廉價文字牆、做出競品級互動視覺」的真實踩坑與方法論歸檔於此：
+
+- **[AI 的美感：從「AI 味文字牆」到「競品級互動視覺頁」的實戰復盤](docs/ai-aesthetics/WEB_DESIGN_BENCHMARK_PLAYBOOK.md)**
+  - 拆解 4 大 AI 醜網頁病灶（假改皮、文字牆、繁中負字距窒息感、靜態死圖）
+  - 整理對標 **E2B / Browserbase / Linear / Cursor** 可直接截取複製的互動元件清單（實機終端沙盒、6 格微型 UI Bento、相容性跑馬燈、里程表數據帶、滑鼠追蹤微光）
+  - 附上 6 道可直接貼給 AI Agent 的網頁美感驗收閘門（80%+ 視覺佔比、繁中正字距、Anti-Slop 底線、GPU 動態紀律）
+
+---
+
 ## 目錄結構與快速上手
 
 ```text
 .
-├── README.md                              # 本手冊
+├── README.md                                            # 本手冊
 ├── docs/
-│   └── SPEC_ZERO_TEXT_SHORT.md            # 完整四幕無字幕分鏡規格書（《一顆乾飼料的復仇》）
+│   ├── SPEC_ZERO_TEXT_SHORT.md                          # 完整四幕無字幕分鏡規格書（《一顆乾飼料的復仇》）
+│   └── ai-aesthetics/
+│       └── WEB_DESIGN_BENCHMARK_PLAYBOOK.md             # AI 的美感：競品對標與去 AI 味網頁實戰復盤
 ├── examples/
-│   └── revenge_kibble_manifest.json       # 首尾幀鎖臉 + 「只露手不露臉」生片 Manifest 範本
+│   └── revenge_kibble_manifest.json                     # 首尾幀鎖臉 + 「只露手不露臉」生片 Manifest 範本
 ├── scripts/
-│   └── assemble_silent_short.py           # 三層音景母帶合片 + 3x3 接縫抽幀自檢腳本
-└── LICENSE                                # MIT License
+│   └── assemble_silent_short.py                         # 三層音景母帶合片 + 3x3 接縫抽幀自檢腳本
+└── LICENSE                                              # MIT License
 ```
 
 ### 執行合片與自檢腳本
